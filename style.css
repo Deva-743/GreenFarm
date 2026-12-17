@@ -1,0 +1,248 @@
+:root
+{
+    --txt-col:#222222;
+    --back-col: #F8FAF5;
+    --dark-col: #14532D;
+    --light-col:#65A30D;
+}
+
+*
+{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    padding: 10px 15px;
+}
+.logo
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.icon
+{
+    background-image: url("logo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 50px;
+    height: 50px;
+}
+.nav-links
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.nav-links a
+{
+    color:var(--txt-col);
+    background-color: var(--back-col);
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+.nav-links a:hover
+{
+    background-color: var(--dark-col);
+    color: white;
+}
+.login
+{
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color: var(--dark-col);
+    color: white;
+    border: none;
+    width: fit-content;
+}
+.main-content
+{
+   background-image: url(background.jpg);
+   background-size:cover;
+   background-position: center;
+   background-repeat:no-repeat;
+   height:auto;
+
+}
+.text-content
+{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 40px 100px;
+}
+.text-content h2
+{
+    font-size: 40px;
+    color: rgb(1, 42, 129);
+}
+#green
+{
+    color: var(--light-col);
+    font-size: 50px;
+}
+.text-content h1
+{
+    font-size: 50px;
+    color: white;
+}
+.text-content h3
+{
+    font-size: 20px;
+    color: var(--txt-col);
+}
+.features
+{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content:space-evenly;
+    align-items: center;
+    padding: 30px;
+    background-color: white;
+}
+.feature
+{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    box-shadow:2px 4px 10px rgb(198, 238, 198);
+    border-radius: 5px;
+}
+.feature .img1
+{
+    background-image: url(feature1.png);
+    background-size: cover;
+    background-position: center;
+    width: 50px;
+    height: 50px;
+    background-color: #e3f6cc;
+    border-radius: 10px;
+}
+.feature .img2
+{
+    background-image: url(feature2.png);
+    background-size: cover;
+    background-position: center;
+    width: 50px;
+    height: 50px;
+    background-color: #e3f6cc;
+    border-radius: 10px;
+}
+.feature .img3
+{
+    background-image: url(feature3.png);
+    background-size: cover;
+    background-position: center;
+    width: 50px;
+    height: 50px;
+    background-color: #e3f6cc;
+    border-radius: 10px;
+}
+#about
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.about-content
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    width: 80%;
+}
+.about-img
+{
+    background-image: url(about.jpg);
+    background-size: cover;
+    border-radius: 20px;
+}
+.about-text
+{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 50px;
+    text-align: justify;
+    font-size: 25px;
+}
+.about-text h1
+{
+    font-size: 50px;
+}
+#gallery h1
+{
+    text-align: center;
+    padding: 15px;
+}
+.gallery-grid
+{
+    padding: 30px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.gall-img img
+{
+    width: 300px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+footer
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--dark-col);
+    color: white;
+    padding: 20px;
+}
+.contact img
+{
+    width: 50px;
+    height: 50px;
+    
+}
+
+@media (max-width:768px) 
+{
+    .nav-links
+    {
+        display: none;
+    }
+    .main-content
+    {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+    }
+    .feature
+    {
+        flex-grow: 1;
+    }
+    .about-content
+    {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr;
+    }
+    .about-img
+    {
+
+    }  
+}
